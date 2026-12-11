@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: playwright
-  version: "1.65.2"
+  version: "1.66.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/microsoft/${{ name }}/archive//v${{ version }}.tar.gz
-  sha256: c7436416781063fdb0ca969076f5eb522de697c5a5af7601f0cac8e2f657ed51
+  sha256: d8ebe0afbb692c530f48eb697cdedec13b4a3c7fb0fb286c9fff638d4cbdda7b
 
 build:
   number: 0
